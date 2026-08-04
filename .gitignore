@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE and local editor state
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ESP-IDF / CMake build output
+/build/
+/cmake-build-*/
+/managed_components/
+/compile_commands.json
+sdkconfig.old
+sdkconfig.*.old
+
+# Python environments and caches
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller output
+/dist/
+
+# Local environment and logs
+.env
+.env.*
+!.env.example
+*.log
+

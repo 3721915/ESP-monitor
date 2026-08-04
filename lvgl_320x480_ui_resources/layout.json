@@ -1,0 +1,70 @@
+{
+  "screen": {
+    "width": 320,
+    "height": 480
+  },
+  "background": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 480,
+    "asset": "png/background_320x480.png"
+  },
+  "main_panel": {
+    "x": 12,
+    "y": 12,
+    "w": 296,
+    "h": 456,
+    "asset": "png/panel_main_296x456.png"
+  },
+  "status": {
+    "x": 16,
+    "y": 18,
+    "w": 288,
+    "h": 52,
+    "asset": "png/panel_status_288x52.png"
+  },
+  "task_panel": {
+    "x": 16,
+    "y": 78,
+    "w": 288,
+    "h": 150,
+    "asset": "png/panel_task_288x150.png"
+  },
+  "p_core": {
+    "x": 16,
+    "y": 238,
+    "w": 136,
+    "h": 104,
+    "asset": "png/panel_metric_136x104.png"
+  },
+  "e_core": {
+    "x": 168,
+    "y": 238,
+    "w": 136,
+    "h": 104,
+    "asset": "png/panel_metric_136x104.png"
+  },
+  "memory": {
+    "x": 16,
+    "y": 350,
+    "w": 136,
+    "h": 76,
+    "asset": "png/panel_small_136x76.png"
+  },
+  "swap": {
+    "x": 168,
+    "y": 350,
+    "w": 136,
+    "h": 76,
+    "asset": "png/panel_small_136x76.png"
+  },
+  "footer": {
+    "x": 16,
+    "y": 434,
+    "w": 288,
+    "h": 34,
+    "asset": "png/panel_footer_288x62.png",
+    "note": "可裁切或直接按高度34显示"
+  }
+}
