@@ -4,7 +4,7 @@
 P-Core、E-Core、内存与 Swap 数据，并读取当前 Codex 任务状态，通过 USB 串口发送到
 ESP32-S3 实时显示。
 
-![ESP Monitor 界面预览](lvgl_320x480_ui_resources/preview_480x320.png)
+![alt text](image.png)
 
 ## 功能
 
